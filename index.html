@@ -2290,7 +2290,7 @@ function render(){
   const v = UI.view;
   if (MODS[v]) renderModule(v);
   else ({dashboard:renderDashboard, dre:renderDRE, fluxo:renderFC, balancete:renderBalancete, indicadores:renderIndicadores, historico:renderHistorico, config:renderConfig, conciliacao:renderConciliacao}[v] || renderDashboard)();
-  document.title = `${(NAV.flatMap(n=>n[1]).find(i=>i[0]===v)||[,,'Dashboard'])[2]} · Master Financeiro`;
+  document.title = `${(NAV.flatMap(n=>n[1]).find(i=>i[0]===v)||[,,'Dashboard'])[2]} · Master Sportwear · Financeiro & Controladoria`;
 }
 $('#today').textContent = fdate(TODAY);
 function startApp(){ applyPlano(); initPeriod(); fillPeriod(); buildNav(); savePill(); render(); }
